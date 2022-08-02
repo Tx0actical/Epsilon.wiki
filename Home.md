@@ -1,8 +1,3 @@
-Welcome to the EpsilonScript wiki!
-
-<aside>
-⚠️ All other projects suspended till this one gets done
-
 </aside>
 
 ## Stochastic Optimization of System Wide Performance Characteristics in WindowsOS using PowerShell.
