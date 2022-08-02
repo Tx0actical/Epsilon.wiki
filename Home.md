@@ -28,18 +28,27 @@ Welcome to the EpsilonScript wiki!
 - Script can perform security functions by recognizing suspicious processes and kill them.
 
 - Most importantly, the script will collect logs, there will be functions for determining problems that the system might be facing. Those functions should calculate probabilities to determine (with best possible confidence) possible problem(s), and based on that probability, it should trigger specific remediation methods (specific to the determined problem). Specifically, critical or warning logs can be looked into, for better determination.
+
 - **Windows** **Updates:** Even windows updates can be based on the EventLog. The logs can be searched for the last time the system was updated and based upon that (for eg., if the last time the system was updated was more than 40 days ago, chances are, that the system is not updated. Also the script may attempt to turn on automatic updates after updating. Moreover, even before checking for updates manually the script can straightaway check if automatic updates are enabled, if they are, then it can skip to checking for updates), the function should decide whether to check for updates or not.
+
 - **Network Optimization**: Script can renew DHCP lease, configure DNS to CloudFlare (More rules can be added!)
+
 - **Disk Optimization**: Script can check when the disk was last optimized
+
 - Each of the mentioned Sub-Sections can later be converted into structures containing functions. But this is a speculation.
+
 - This being a custom script. The usual naming conventions were not strictly followed because of the following reasons:
     - To make more functions more descriptive, their type is mentioned after the function that it performs. And that function not being normal, is written in a way to be descriptive.
     - To avoid conflict with existing functions and cmdlets within PowerShell.
     - Some functions names are esoteric, meaning, they are unique to this script.
     - Moreover, these functions are defined inside script, they are not called directly in a command-line.
+
 - There should be extensive focus on reducing restarts.
+
 - Various functional tests are implemented, in-line with the best practices of unit testing. Best example being the `$MasterInputDispatchCenterFunctionStatus` **variable without which being set to true the script cannot perform maintenance tasks and all the sub-sections will not run.
+
 - An important thing to keep in mind while determining the cause of a particular problem, is to analyze what was going on when the problem happened or in other words, what was the state?
+
 - Maybe the script should put more focus on security
 
 ## Restarting behavior
@@ -47,14 +56,19 @@ Welcome to the EpsilonScript wiki!
 ### Before restart
 
 1. Anytime the script needs to restart in-between it should record which line number it was at.
+
 2. Then, that integer can be saved into a persistent location like registry or writing to a file.
+
 3. Then, as a last step it can create a scheduled task that runs that script again after restart.
+
 4. Then only a successful restart can happen.
 
 ### After restart
 
 1. When the script is run, it should query logs to check if the last restart was caused by the script itself.
+
 2. If true, then it can query a file(or registry) that contains an integer indicating the line number at which the control was forced to call the OS to restart.
+
 3. If false, the script can skip the zero section altogether and continue executing normally. 
 
 <aside>
