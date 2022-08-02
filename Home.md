@@ -40,7 +40,7 @@
 
 - There should be extensive focus on reducing restarts.
 
-- Various functional tests are implemented, in-line with the best practices of unit testing. Best example being the `$MasterInputDispatchCenterFunctionStatus` **variable without which being set to true the script cannot perform maintenance tasks and all the sub-sections will not run.
+- Various functional tests are implemented, in-line with the best practices of unit testing. Best example being the `$MasterInputDispatchCenterFunctionStatus` variable without which being set to true the script cannot perform maintenance tasks and all the sub-sections will not run.
 
 - An important thing to keep in mind while determining the cause of a particular problem, is to analyze what was going on when the problem happened or in other words, what was the state?
 
