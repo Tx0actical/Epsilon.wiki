@@ -24,7 +24,7 @@ Welcome to the EpsilonScript wiki!
 - Most importantly, the script will collect logs, there will be functions for determining problems that the system might be facing. Those functions should calculate probabilities to determine (with best possible confidence) possible problem(s), and based on that probability, it should trigger specific remediation methods (specific to the determined problem). Specifically, critical or warning logs can be looked into, for better determination.
 - **Windows** **Updates:** Even windows updates can be based on the EventLog. The logs can be searched for the last time the system was updated and based upon that (for eg., if the last time the system was updated was more than 40 days ago, chances are, that the system is not updated. Also the script may attempt to turn on automatic updates after updating. Moreover, even before checking for updates manually the script can straightaway check if automatic updates are enabled, if they are, then it can skip to checking for updates), the function should decide whether to check for updates or not.
 - **Network Optimization**: Script can renew DHCP lease, configure DNS to CloudFlare (More rules can be added!)
-- **Disk Optimization: ****Script can check when the disk was last optimized
+- **Disk Optimization**: Script can check when the disk was last optimized
 - Each of the mentioned Sub-Sections can later be converted into structures containing functions. But this is a speculation.
 - This being a custom script. The usual naming conventions were not strictly followed because of the following reasons:
     - To make more functions more descriptive, their type is mentioned after the function that it performs. And that function not being normal, is written in a way to be descriptive.
