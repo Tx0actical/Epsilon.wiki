@@ -7,6 +7,12 @@
 
 </aside>
 
+<aside>
+💡 An element of randomness can be added to the manner in which optimizing functions are callled. That’s because there are some limitations in which Windows Event logs are useful in providing inputs to the methods that are deterministic in nature. For example, a simple operation to disable a service need not to be based on some complex reason.
+So the decision of whether or not to disable that service or take a certain action defined by a function, can be simply left to random chance.
+So the added randomness may allow the whole model to be stochastic rather than deterministic.
+</aside> 
+
 - To automate system file integrity checking, SFC and DISM can be used.
     - Additional rules can be applied, for eg. using task scheduler to trigger the script when a critical warning has lead to a sudden reboot. This can be looked by event viewer.
     - Another thing, after running SFC, if problems were found and fixed, them system needs to restart, but upon restart, either the script should continue to run or TS should run another script based on the restart event.
