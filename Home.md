@@ -9,6 +9,7 @@
 
 <aside>
 
+
 💡 An element of randomness can be added to the manner in which optimizing functions are callled. That’s because there are some limitations in which Windows Event logs are useful in providing inputs to the methods that are deterministic in nature. For example, a simple operation to disable a service need not to be based on some complex reason.
 So the decision of whether or not to disable that service or take a certain action defined by a function, can be simply left to random chance.
 So the added randomness may allow the whole model to be stochastic rather than deterministic.
