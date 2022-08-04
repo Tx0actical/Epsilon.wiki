@@ -5,8 +5,8 @@
 <aside>
 💡 The most important aspect of the final script would be that the user doesn’t even need to specify what type of error he/she is facing, the script will auto-’magically’ pull data from logs, determine the type of error and try to fix that. A realistic and useful aim would be solve a problem for which there is no troubleshooter available.
 
-</aside>
 
+</aside>
 
 <aside>
 
